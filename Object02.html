@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        
+        
+
+        var zhaoyun= {
+            name:"赵云",
+            id:10001,
+            tel:10086,
+        }
+        var qianduoduo= {
+            name:"钱多多",
+            id:10002,
+            tel:10082,
+        }
+        var zhangsan= {
+            name:"张三",
+            id:10003,
+            tel:10083,
+        }
+        var lisi= {
+            name:"李四",
+            id:10004,
+            tel:10084,
+        }
+        var wangwu= {
+            name:"王五",
+            id:10005,
+            tel:10085,
+        }
+
+
+        var classmates = [zhaoyun,qianduoduo,zhangsan,lisi,wangwu];
+
+        var i = 0;
+
+       
+
+        for (i ; i < classmates.length; i++ )
+        {
+
+            // console.log(classmates[i]);
+
+            console.log(`我的名字是 ${classmates[i].name},学号是 ${classmates[i].id}, 电话号码是 ${classmates[i].tel}`);
+
+        }
+
+        zhaoyun.tel = 18888;
+
+        console.log(`${zhaoyun.name},${zhaoyun.id},${zhaoyun.tel}`);
+
+        
+
+        
+
+
+
+
+
+
+    </script>
+</body>
+</html>

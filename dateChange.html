@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // Number类型 转化 String类型
+
+
+        var num = 50.77;
+
+        var s1 = num.toString();
+
+        var s2 = String(num);
+
+        console.log(num);
+
+        console.log(s1);
+
+        console.log(s2);
+
+
+        // 隐式转换
+        var s3 = num + " ";
+
+        console.log(s3);
+
+
+
+        // String类型 转化 Number类型
+        var string = " 88.78 ";
+        var n1 = parseInt(string);//去掉小数部分
+
+        var n2 = parseFloat(string);
+
+        var n3 = Number(string);
+
+        console.log(n1);
+
+        console.log(n2);
+
+        console.log(n3);
+
+
+        console.log("--------------");
+
+        var number1 = string - 0;
+
+        var number2 = string * 1;  //  这样做时，会将string转化为number
+
+        var number3 = string / 1;
+
+
+        console.log(number1);
+
+        console.log(number2);
+        
+        console.log(number3);
+        
+        
+        
+        
+        
+        
+        
+        
+        
+
+
+
+
+
+
+    </script>
+</body>
+</html>

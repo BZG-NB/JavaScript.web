@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+            var arry = [5,4,3,2,1];
+            console.log(arry);
+            var num = 0;
+            for (var i = 0 ; i < arry.length - 1 ; i++)
+            {
+                if (arry[i] > arry[i+1])
+                    {
+                        var c = arry[i];
+                        arry[i] = arry[i+1];
+                        arry[i+1] = c;
+                    }
+                num++;
+            }
+            console.log(arry);
+            for (var i = 0 ; i < arry.length - 1 - 1 ; i++)
+            {
+                if (arry[i] > arry[i+1])
+                    {
+                        var c = arry[i];
+                        arry[i] = arry[i+1];
+                        arry[i+1] = c;
+                    }
+                num++;
+            }
+
+            console.log(arry);
+            console.log(num);
+
+
+            console.log("----------------------------------");
+
+
+            var arry = [5,4,3,2,1];
+
+            console.log(arry);
+            var num = 0;
+            for (var j = 0 ; j < arry.length - 1 ; j++)
+            
+            for (var i = 0 ; i < arry.length - 1 - j ; i++)
+            {
+                if (arry[i] > arry[i+1])
+                    {
+                        var c = arry[i];
+                        arry[i] = arry[i+1];
+                        arry[i+1] = c;
+                    }
+                num++;
+            }
+            console.log(arry);
+
+            console.log(num);
+
+
+
+
+    </script>
+</body>
+</html>

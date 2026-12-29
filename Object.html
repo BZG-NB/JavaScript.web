@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //学号数组
+        var ids = ["1001","1002","1003","1004","1005"];
+        // 姓名数组
+        var names = ["赵一","钱多多","张三","李四","王五"];
+        // 电话号码数组
+        var tells = ["10086","10082","10083","10084","10085"];
+
+        var i = 0;
+
+        for (i ; i < ids.length ; i++)
+            {
+                console.log(`我的名字是 ${names[i]},学号是 ${ids[i]}, 电话号码是 ${tells[i]}`);
+                
+            }
+
+        //但是 ids names tells 不一定是强关联性
+
+
+        //所以引出 对象object 有点类似于C语言里面的sturct 结构体
+
+        var zhaoyun= {
+            name:"赵云",
+            id:10001,
+            tel:10086,
+        }
+
+        console.log(obj);
+
+        console.log(`小明的年龄为${obj.age}`);
+
+        var zhaoyun= {
+            name:"赵云",
+            id:10001,
+            tel:10086,
+        }
+        var qianduoduo= {
+            name:"钱多多",
+            id:10002,
+            tel:10082,
+        }
+        var zhangsan= {
+            name:"张三",
+            id:10003,
+            tel:10083,
+        }
+        var lisi= {
+            name:"李四",
+            id:10004,
+            tel:10084,
+        }
+        var wangwu= {
+            name:"王五",
+            id:10005,
+            tel:10085,
+        }
+
+
+        
+
+        
+        
+
+
+    </script>
+</body>
+</html>

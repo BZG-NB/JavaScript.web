@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+            //循环，遍历数组
+        // var arry = [109,22,21,43,451,45,4,44];
+        // for (var i = 0 ; i < arry.length ; i++)
+        //     {
+        //         // console.log(arry[i]);
+
+        //         if (i == 4)
+        //         {
+                   
+        //             continue;
+        //         }
+        //         console.log(arry[i]);
+        //     }
+
+        //排序来啦，最经典的冒泡排序，从小到大
+        // var arry = [109,22,21,43,451,45,4,44];
+
+        // console.log(arry);
+
+        // for ( var i = 0 ; i < arry.length - 1 ; i++)  //一定要减去 1 ，确保数组不会溢出
+        //     {
+        //         if (arry[i] > arry[i+1])
+        //             {
+        //                 var c = arry[i];
+        //                 arry[i] = arry[i+1];
+        //                 arry[i+1] = c;
+        //             }
+        //     }
+        // console.log(arry);
+
+
+        // //第二次循环
+        // for ( var i = 0 ; i < arry.length - 2 ; i++)  //一定要减去 2 ，确保数组不会溢出
+        //     {
+        //         if (arry[i] > arry[i+1])
+        //             {
+        //                 var c = arry[i];
+        //                 arry[i] = arry[i+1];
+        //                 arry[i+1] = c;
+        //             }
+        //     }
+        // console.log(arry);
+            var arry = [109,22,21,43,451,45,4,44];
+
+            console.log(arry);
+
+            var number = 0;
+
+            for (var j = 0 ; j < arry.length ;j++)
+
+                for ( var i = 0 ; i < arry.length - 1 -j ; i++)  //一定要减去 j ，确保数组不会溢出
+                    {
+                        if (arry[i] > arry[i+1])
+                            {
+
+                                var c = arry[i];
+                                arry[i] = arry[i+1];
+                                arry[i+1] = c;
+
+                            }
+                        number++;
+                    }
+                console.log(arry);
+
+                console.log(number);
+
+
+
+            // var arry = [109,22,21,43,451,45,4,44];
+            // for (var i = 0 ; i < arry.length ; i++)
+            // {
+            //     if (arry[i] > arry[i+1])
+            //         {
+            //             var c = arry[i];
+            //             arry[i] = arry[i+1];
+            //             arry[i+1] = c;
+            //         }
+                
+            // }
+            // console.log(arry[i]);
+                
+
+
+            
+        
+
+
+
+
+    </script>
+</body>
+</html>
